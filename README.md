@@ -48,13 +48,13 @@ Six retained screenshots from the original lab document the Active Directory use
 
 These repository images were reconstructed after the original lab was decommissioned. They are educational illustrations, not original screenshots or independent proof of historical configuration:
 
-- [Lab architecture](01-lab-architecture.png) — illustrative topology.
-- [Active Directory users](02-active-directory-users.png) — users, groups, and organizational units.
-- [PowerShell provisioning](03-powershell-provisioning.png) — conceptual account management example; visible commands should be independently tested.
-- [DNS Manager](04-dns-manager.png) — DNS administration illustration.
-- [DHCP Manager](05-dhcp-manager.png) — scopes and address allocation illustration.
-- [NTFS permissions](06-ntfs-permissions.png) — shared-folder access illustration.
-- [Windows domain join](08-windows-domain-join.png) — client domain administration illustration.
+- [Lab architecture](images/01-lab-architecture.png) — illustrative topology.
+- [Active Directory users](images/02-active-directory-users.png) — users, groups, and organizational units.
+- [PowerShell provisioning](images/03-powershell-provisioning.png) — conceptual account management example; visible commands should be independently tested.
+- [DNS Manager](images/04-dns-manager.png) — DNS administration illustration.
+- [DHCP Manager](images/05-dhcp-manager.png) — scopes and address allocation illustration.
+- [NTFS permissions](images/06-ntfs-permissions.png) — shared-folder access illustration.
+- [Windows domain join](images/08-windows-domain-join.png) — client domain administration illustration.
 
 The repository notes that a separate recreated NAT/PAT illustration has not been added. The retained originals should not be interpreted as evidence for every additional service described in the project.
 
